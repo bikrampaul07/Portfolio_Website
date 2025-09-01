@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+
+
+@theme {
+  --font-love: "Love Ya Like A Sister", cursive;
+  --font-patrick: "Patrick Hand", cursive;
+  --font-audiowide: "Audiowide", cursive;
+}
+
